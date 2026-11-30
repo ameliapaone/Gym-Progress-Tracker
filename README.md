@@ -35,5 +35,4 @@ Course concepts used:
   
 Files:
 - gym_tracker.ipynb: Main notebook, with an explanation before each section of code
-- gym_tracker.py: The same program as a plain Python file
 - README.md:	This file
